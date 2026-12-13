@@ -1,4 +1,4 @@
-# Hi, I'm Shailen
+# Hi, I'm Shailen 👋
 
 I'm an Engineering Systems and Computing student at the **University of Guelph** (B.Eng., expected April 2029), interested in hardware and embedded systems.
 
@@ -27,4 +27,4 @@ I'm an Engineering Systems and Computing student at the **University of Guelph**
 ## Get in touch
 
 - LinkedIn: [linkedin.com/in/shailen-naik-844098437](https://www.linkedin.com/in/shailen-naik-844098437/)
-- Email: Shailennnaik@gmail.com
+- Email: shailen@uoguelph.ca
