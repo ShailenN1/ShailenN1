@@ -1,4 +1,4 @@
-# Hi, I'm Shailen 👋
+# Hi, I'm Shailen
 
 I'm an Engineering Systems and Computing student at the **University of Guelph** (B.Eng., expected April 2029), interested in hardware and embedded systems.
 
